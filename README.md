@@ -65,8 +65,8 @@ trading_project/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd trading_project
+git clone https://github.com/JSKJSR/trading_strategy_nifty.git
+cd trading_strategy_nifty
 ```
 
 ### 2. Create Virtual Environment
