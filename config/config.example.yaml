@@ -1,0 +1,72 @@
+backtesting:
+  commission: 0.0003
+  end_date: '2023-12-31'
+  initial_capital: 100000
+  slippage: 0.0005
+  start_date: '2023-01-01'
+capital:
+  initial_capital: 100000
+  reserve_capital: 20000
+data:
+  cache_duration: 300
+  cache_enabled: true
+  historical_data_path: data/historical
+  instruments_cache: data/instruments.csv
+database:
+  postgresql:
+    database: trading_db
+    host: localhost
+    password: YOUR_DB_PASSWORD_HERE
+    port: 5432
+    user: postgres
+  sqlite:
+    path: data/trading.db
+  type: sqlite
+fyers:
+  access_token: YOUR_FYERS_ACCESS_TOKEN_HERE
+  client_id: YOUR_FYERS_CLIENT_ID_HERE
+  grant_type: authorization_code
+  redirect_uri: https://trade.fyers.in/api-login/redirect-uri/index.html
+  response_type: code
+  secret_key: YOUR_FYERS_SECRET_KEY_HERE
+logging:
+  backup_count: 5
+  console_output: true
+  file_path: logs/trading.log
+  level: INFO
+  max_bytes: 10485760
+notifications:
+  email:
+    enabled: false
+    recipients: []
+    sender: ''
+    smtp_port: 587
+    smtp_server: ''
+  enabled: false
+  telegram:
+    bot_token: YOUR_TELEGRAM_BOT_TOKEN_HERE
+    chat_id: YOUR_TELEGRAM_CHAT_ID_HERE
+    enabled: false
+risk_management:
+  default_stop_loss: 0.1
+  max_daily_loss: 0.1
+  max_portfolio_risk: 0.1
+  max_position_size: 0.1
+  max_positions: 5
+  position_sizing_method: fixed_percentage
+strategies:
+  enabled: []
+  parameters: {}
+trading:
+  market_hours:
+    end: '15:30'
+    start: 09:15
+    timezone: Asia/Kolkata
+  mode: paper
+  order_type: MARKET
+  product_type: MIS
+zerodha:
+  access_token: YOUR_ZERODHA_ACCESS_TOKEN_HERE
+  api_key: YOUR_ZERODHA_API_KEY_HERE
+  api_secret: YOUR_ZERODHA_API_SECRET_HERE
+  user_id: YOUR_ZERODHA_USER_ID_HERE
